@@ -212,88 +212,151 @@
       <div class="pull-quote">風味不只存在於舌尖，也存在於整體感官經驗。</div>
     </section>
 
-    <section class="slide" id="slide-8">
-      <div class="section-label">07 / CONNECT THE DOTS</div>
-      <h2>知識之間，<em>如何互相連結？</em></h2>
-      <p class="lead">以「風味」為核心，從原料一路延伸到物理條件與感官設計。</p>
-      <div class="connection-flow">
-        <div class="flow-block">
-          <span>01</span>
-          <strong>原料</strong>
-          <small>原料分類與特性</small>
-        </div>
-        <div class="flow-arrow">→</div>
-        <div class="flow-block">
-          <span>02</span>
-          <strong>風味</strong>
-          <small>酸甜苦與香氣</small>
-        </div>
-        <div class="flow-arrow">→</div>
-        <div class="flow-block">
-          <span>03</span>
-          <strong>物理</strong>
-          <small>溫度、質地與混合</small>
-        </div>
-        <div class="flow-arrow">→</div>
-        <div class="flow-block">
-          <span>04</span>
-          <strong>感官</strong>
-          <small>器皿與視覺體驗</small>
-        </div>
-      </div>
-      <div class="note-box">
-        <strong>知識圖譜的價值</strong>
-        <p>當 Wiki 條目具有關聯，讀者便能從單一主題延伸到相關概念，而不是只閱讀孤立的知識片段。</p>
-      </div>
-    </section>
+<section class="slide" id="slide-8">
+  <div class="section-label">07 / FLAVOR STRUCTURE</div>
+  <h2>一杯飲品的風味，<br><em>來自多重感官的交互作用。</em></h2>
+  <p class="lead">
+    味覺、嗅覺與口腔觸感並不是各自獨立的。
+    它們會共同影響我們對一種飲品的整體印象。
+  </p>
 
-    <section class="slide" id="slide-9">
-      <div class="section-label">08 / WORKFLOW</div>
-      <h2>從資料到簡報：<em>工作流程。</em></h2>
-      <p class="lead">本專案將知識整理、關聯建立與教學內容生成拆分為可檢查的階段。</p>
-      <ol class="workflow-list">
-        <li><span>01</span><strong>Source Ingestion</strong><small>整理原始資料</small></li>
-        <li><span>02</span><strong>Knowledge Extraction</strong><small>擷取核心概念</small></li>
-        <li><span>03</span><strong>Wiki Generation</strong><small>建立八篇知識條目</small></li>
-        <li><span>04</span><strong>Wiki Linking</strong><small>建立條目間的連結</small></li>
-        <li><span>05</span><strong>Knowledge Validation</strong><small>檢查內容與來源</small></li>
-        <li><span>06</span><strong>Knowledge Graph</strong><small>建立 JSON 知識圖譜</small></li>
-        <li><span>07</span><strong>Knowledge Retrieval</strong><small>依主題取用知識</small></li>
-        <li><span>08</span><strong>HTML Slide Generation</strong><small>生成教學簡報</small></li>
-        <li><span>09</span><strong>Final Review</strong><small>檢查內容與網頁</small></li>
-      </ol>
-    </section>
+  <div class="three-columns">
+    <article class="info-card">
+      <span class="card-number">01 / TASTE</span>
+      <h3>味覺</h3>
+      <p>甜、酸、苦、鹹、鮮等基本味覺，構成飲品最直接的味道印象。</p>
+      <span class="card-tag">FLAVOR FOUNDATION</span>
+    </article>
 
-    <section class="slide" id="slide-10">
-      <div class="section-label">09 / VALIDATION & REFLECTION</div>
-      <h2>生成不是終點，<em>檢查才是關鍵。</em></h2>
-      <div class="reflection-grid">
-        <article>
-          <span class="topic-index">VALIDATION</span>
-          <h3>內容檢查</h3>
-          <p>確認 Wiki 條目是否具備清楚定義、核心概念、詞彙說明與相關連結。</p>
-        </article>
-        <article>
-          <span class="topic-index">STRUCTURE</span>
-          <h3>結構檢查</h3>
-          <p>確認 JSON 格式、節點 ID、文件路徑與關聯目標是否一致。</p>
-        </article>
-        <article>
-          <span class="topic-index">INTERFACE</span>
-          <h3>網頁檢查</h3>
-          <p>確認簡報能否正常翻頁、顯示進度，以及開啟 Wiki 連結。</p>
-        </article>
-      </div>
-      <div class="reflection-box">
-        <h3>專案反思</h3>
-        <p>
-          LLM 能協助整理大量資訊並建立初步架構，但生成內容仍需要人工確認。
-          尤其是專業名詞、資料來源與數值資訊，不能只因為文字看起來完整就視為正確。
-          將工作流程拆成不同階段，能讓錯誤更容易被定位，也讓知識庫更容易持續更新。
-        </p>
-      </div>
-      <p class="small-note">請依實際測試結果補充執行紀錄，不要將尚未測試的項目寫成已通過。</p>
-    </section>
+    <article class="info-card accent-card">
+      <span class="card-number">02 / AROMA</span>
+      <h3>嗅覺</h3>
+      <p>果香、花香、草本與香料氣息，讓風味具有更多層次與辨識度。</p>
+      <span class="card-tag">AROMATIC PROFILE</span>
+    </article>
+
+    <article class="info-card">
+      <span class="card-number">03 / TEXTURE</span>
+      <h3>口腔觸感</h3>
+      <p>濃稠度、氣泡、溫度與液體質地，都會影響飲品帶來的感受。</p>
+      <span class="card-tag">MOUTHFEEL</span>
+    </article>
+  </div>
+
+  <div class="pull-quote">
+    風味不只是「嚐起來是什麼」，也包含「聞起來如何」與「感覺如何」。
+  </div>
+</section>
+
+
+  
+<section class="slide" id="slide-9">
+  <div class="section-label">08 / FLAVOR VOCABULARY</div>
+  <h2>如何描述風味？<br><em>建立一套感官語言。</em></h2>
+  <p class="lead">
+    風味輪是一種整理與辨識香氣、味道的工具，
+    能幫助我們將模糊的感官印象轉化成具體的描述。
+  </p>
+
+  <div class="topic-grid">
+    <article class="topic-panel">
+      <span class="topic-index">AROMA</span>
+      <h3>香氣分類</h3>
+      <ul>
+        <li>果香：柑橘、莓果、熱帶水果</li>
+        <li>花香：玫瑰、茉莉、橙花</li>
+        <li>草本：薄荷、迷迭香、茶葉</li>
+        <li>香料：肉桂、薑、丁香</li>
+      </ul>
+    </article>
+
+    <article class="topic-panel">
+      <span class="topic-index">TASTE</span>
+      <h3>味覺分類</h3>
+      <ul>
+        <li>甜味：圓潤、柔和的味覺印象</li>
+        <li>酸味：明亮、清爽的味覺印象</li>
+        <li>苦味：深沉、具有層次的味覺印象</li>
+        <li>鮮味：豐富、厚實的味覺印象</li>
+      </ul>
+    </article>
+  </div>
+
+  <div class="note-box">
+    <strong>風味描述的三個步驟</strong>
+    <p>
+      先辨認主要味覺，再觀察香氣類型，
+      最後用具體詞彙描述整體印象。
+      同一種原料也可能同時帶有多種風味特徵。
+    </p>
+  </div>
+
+  <p class="small-note">
+    風味輪是分類與溝通工具，並不是每種原料都只能歸屬於單一類別。
+  </p>
+</section>
+
+
+   
+<section class="slide" id="slide-10">
+  <div class="section-label">09 / SENSORY DESIGN</div>
+  <h2>飲品的設計，<br><em>從感官體驗開始。</em></h2>
+  <p class="lead">
+    飲品的整體印象不只來自味道，
+    色彩、香氣、器皿與質地也會影響感官體驗。
+  </p>
+
+  <div class="topic-grid">
+    <article class="topic-panel">
+      <span class="topic-index">VISUAL</span>
+      <h3>視覺與色彩</h3>
+      <p>色彩會影響人們對飲品風味的預期，也能傳達飲品的主題與個性。</p>
+      <ul>
+        <li>明亮色彩容易形成清新印象</li>
+        <li>深色調可能帶來沉穩印象</li>
+        <li>透明度與層次也是視覺元素</li>
+      </ul>
+    </article>
+
+    <article class="topic-panel">
+      <span class="topic-index">PRESENTATION</span>
+      <h3>器皿與裝飾</h3>
+      <p>器皿的形狀、材質與裝飾元素，會影響飲品的呈現方式。</p>
+      <ul>
+        <li>器皿形狀構成視覺風格</li>
+        <li>材質影響觸覺與溫度感受</li>
+        <li>裝飾可以呼應香氣與主題</li>
+      </ul>
+    </article>
+
+    <article class="topic-panel">
+      <span class="topic-index">TEXTURE</span>
+      <h3>質地與口感</h3>
+      <p>氣泡、濃稠度與溫度，會使相同的風味呈現出不同的感受。</p>
+      <ul>
+        <li>氣泡帶來活潑的口腔觸感</li>
+        <li>不同質地形成不同口感印象</li>
+        <li>溫度會影響香氣與味覺感知</li>
+      </ul>
+    </article>
+
+    <article class="topic-panel">
+      <span class="topic-index">NON-ALCOHOLIC</span>
+      <h3>無酒精飲品的風味設計</h3>
+      <p>透過水果、茶、香草、香料與氣泡等元素，觀察不同風味之間的搭配關係。</p>
+      <ul>
+        <li>水果提供酸甜與果香</li>
+        <li>茶與草本植物帶來香氣層次</li>
+        <li>氣泡與質地增加感官變化</li>
+      </ul>
+    </article>
+  </div>
+
+  <div class="pull-quote">
+    好的飲品設計，是味覺、嗅覺、視覺與觸覺的整體呈現。
+  </div>
+</section>
+
 
     <section class="slide closing" id="slide-11">
       <div class="section-label">10 / THE END</div>
